@@ -5,6 +5,7 @@ const DATA = path.join(__dirname, '..', 'data');
 const save = (n, d) => fs.writeFileSync(path.join(DATA, n + '.json'), JSON.stringify(d, null, 2));
 const yt = (t) => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(t + ' official trailer');
 
+function run() {
 const M = [
   ['Dune: Part Two', 'Sci-Fi', 'English', 166, 8.6, 'now', '2024-03-01', 'Paul Atreides unites with the Fremen to avenge his family and prevent a terrible future.', ['Timothée Chalamet', 'Zendaya', 'Rebecca Ferguson'], '#c9772b', '#2a1305'],
   ['Oppenheimer', 'Drama', 'English', 180, 8.3, 'now', '2023-07-21', 'The story of J. Robert Oppenheimer and the creation of the atomic bomb.', ['Cillian Murphy', 'Emily Blunt', 'Robert Downey Jr.'], '#8a8a8a', '#111'],
@@ -89,3 +90,6 @@ for (let d = 0; d < 4; d++) {
 save('movies', movies); save('cities', cities); save('theatres', theatres); save('screens', screens); save('shows', shows);
 if (!fs.existsSync(path.join(DATA, 'bookings.json'))) save('bookings', []);
 console.log(`Seeded: ${movies.length} movies, ${cities.length} cities, ${theatres.length} theatres, ${screens.length} screens, ${shows.length} shows`);
+}
+module.exports = run;
+if (require.main === module) run();
