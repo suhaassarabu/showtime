@@ -1,0 +1,362 @@
+[
+  {
+    "id": "d1",
+    "cityId": 1,
+    "type": "restaurant",
+    "name": "Anna Nagar Spice Kitchen",
+    "area": "Anna Nagar",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d2",
+    "cityId": 1,
+    "type": "restaurant",
+    "name": "The Anna Nagar Grill",
+    "area": "Anna Nagar",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d3",
+    "cityId": 1,
+    "type": "hotel",
+    "name": "Anna Nagar Stay Inn",
+    "area": "Anna Nagar",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d4",
+    "cityId": 1,
+    "type": "hotel",
+    "name": "Anna Nagar Grand Suites",
+    "area": "Anna Nagar",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d5",
+    "cityId": 2,
+    "type": "restaurant",
+    "name": "Rajajinagar Spice Kitchen",
+    "area": "Rajajinagar",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d6",
+    "cityId": 2,
+    "type": "restaurant",
+    "name": "The Rajajinagar Grill",
+    "area": "Rajajinagar",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d7",
+    "cityId": 2,
+    "type": "hotel",
+    "name": "Rajajinagar Stay Inn",
+    "area": "Rajajinagar",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d8",
+    "cityId": 2,
+    "type": "hotel",
+    "name": "Rajajinagar Grand Suites",
+    "area": "Rajajinagar",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d9",
+    "cityId": 3,
+    "type": "restaurant",
+    "name": "Gachibowli Spice Kitchen",
+    "area": "Gachibowli",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d10",
+    "cityId": 3,
+    "type": "restaurant",
+    "name": "The Gachibowli Grill",
+    "area": "Gachibowli",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d11",
+    "cityId": 3,
+    "type": "hotel",
+    "name": "Gachibowli Stay Inn",
+    "area": "Gachibowli",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d12",
+    "cityId": 3,
+    "type": "hotel",
+    "name": "Gachibowli Grand Suites",
+    "area": "Gachibowli",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d13",
+    "cityId": 4,
+    "type": "restaurant",
+    "name": "Andheri Spice Kitchen",
+    "area": "Andheri",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d14",
+    "cityId": 4,
+    "type": "restaurant",
+    "name": "The Andheri Grill",
+    "area": "Andheri",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d15",
+    "cityId": 4,
+    "type": "hotel",
+    "name": "Andheri Stay Inn",
+    "area": "Andheri",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d16",
+    "cityId": 4,
+    "type": "hotel",
+    "name": "Andheri Grand Suites",
+    "area": "Andheri",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d17",
+    "cityId": 5,
+    "type": "restaurant",
+    "name": "Saket Spice Kitchen",
+    "area": "Saket",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d18",
+    "cityId": 5,
+    "type": "restaurant",
+    "name": "The Saket Grill",
+    "area": "Saket",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d19",
+    "cityId": 5,
+    "type": "hotel",
+    "name": "Saket Stay Inn",
+    "area": "Saket",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d20",
+    "cityId": 5,
+    "type": "hotel",
+    "name": "Saket Grand Suites",
+    "area": "Saket",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d21",
+    "cityId": 6,
+    "type": "restaurant",
+    "name": "Brookefields Spice Kitchen",
+    "area": "Brookefields",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d22",
+    "cityId": 6,
+    "type": "restaurant",
+    "name": "The Brookefields Grill",
+    "area": "Brookefields",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d23",
+    "cityId": 6,
+    "type": "hotel",
+    "name": "Brookefields Stay Inn",
+    "area": "Brookefields",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d24",
+    "cityId": 6,
+    "type": "hotel",
+    "name": "Brookefields Grand Suites",
+    "area": "Brookefields",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d25",
+    "cityId": 7,
+    "type": "restaurant",
+    "name": "Goripalayam Spice Kitchen",
+    "area": "Goripalayam",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d26",
+    "cityId": 7,
+    "type": "restaurant",
+    "name": "The Goripalayam Grill",
+    "area": "Goripalayam",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d27",
+    "cityId": 7,
+    "type": "hotel",
+    "name": "Goripalayam Stay Inn",
+    "area": "Goripalayam",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d28",
+    "cityId": 7,
+    "type": "hotel",
+    "name": "Goripalayam Grand Suites",
+    "area": "Goripalayam",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d29",
+    "cityId": 8,
+    "type": "restaurant",
+    "name": "Thillai Nagar Spice Kitchen",
+    "area": "Thillai Nagar",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d30",
+    "cityId": 8,
+    "type": "restaurant",
+    "name": "The Thillai Nagar Grill",
+    "area": "Thillai Nagar",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d31",
+    "cityId": 8,
+    "type": "hotel",
+    "name": "Thillai Nagar Stay Inn",
+    "area": "Thillai Nagar",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d32",
+    "cityId": 8,
+    "type": "hotel",
+    "name": "Thillai Nagar Grand Suites",
+    "area": "Thillai Nagar",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  },
+  {
+    "id": "d33",
+    "cityId": 9,
+    "type": "restaurant",
+    "name": "Katpadi Spice Kitchen",
+    "area": "Katpadi",
+    "cuisine": "South Indian",
+    "price": 600,
+    "note": "Quick table service. Good for a meal before the show."
+  },
+  {
+    "id": "d34",
+    "cityId": 9,
+    "type": "restaurant",
+    "name": "The Katpadi Grill",
+    "area": "Katpadi",
+    "cuisine": "North Indian and grills",
+    "price": 1000,
+    "note": "Dinner after the late show."
+  },
+  {
+    "id": "d35",
+    "cityId": 9,
+    "type": "hotel",
+    "name": "Katpadi Stay Inn",
+    "area": "Katpadi",
+    "cuisine": "3-star",
+    "price": 2800,
+    "note": "Rooms close to the cinema. Breakfast included."
+  },
+  {
+    "id": "d36",
+    "cityId": 9,
+    "type": "hotel",
+    "name": "Katpadi Grand Suites",
+    "area": "Katpadi",
+    "cuisine": "5-star",
+    "price": 5600,
+    "note": "Suites with city views. Breakfast included."
+  }
+]

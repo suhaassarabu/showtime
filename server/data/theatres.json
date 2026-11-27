@@ -1,0 +1,235 @@
+[
+  {
+    "id": 1,
+    "cityId": 1,
+    "name": "PVR INOX, VR Chennai",
+    "area": "Anna Nagar",
+    "address": "VR Mall, Anna Nagar, Chennai",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 2,
+    "cityId": 1,
+    "name": "AGS Cinemas",
+    "area": "OMR",
+    "address": "Navalur, OMR, Chennai",
+    "format": "Multiplex",
+    "facilities": [
+      "Online Food Ordering",
+      "Wheelchair Access",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 3,
+    "cityId": 1,
+    "name": "Sample Cinemas Velachery",
+    "area": "Velachery",
+    "address": "Velachery Main Road, Chennai",
+    "format": "Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Parking",
+      "Food Court"
+    ],
+    "demo": true
+  },
+  {
+    "id": 4,
+    "cityId": 2,
+    "name": "PVR Orion Mall",
+    "area": "Rajajinagar",
+    "address": "Orion Mall, Dr Rajkumar Rd, Bengaluru",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 5,
+    "cityId": 2,
+    "name": "Sample Multiplex Koramangala",
+    "area": "Koramangala",
+    "address": "Koramangala, Bengaluru",
+    "format": "Multiplex",
+    "facilities": [
+      "Online Food Ordering",
+      "Wheelchair Access",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 6,
+    "cityId": 3,
+    "name": "AMB Cinemas",
+    "area": "Gachibowli",
+    "address": "Gachibowli, Hyderabad",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 7,
+    "cityId": 3,
+    "name": "Sample Screens Kukatpally",
+    "area": "Kukatpally",
+    "address": "Kukatpally, Hyderabad",
+    "format": "Multiplex",
+    "facilities": [
+      "Online Food Ordering",
+      "Wheelchair Access",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 8,
+    "cityId": 4,
+    "name": "Sample Cinemas Andheri",
+    "area": "Andheri",
+    "address": "Andheri West, Mumbai",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 9,
+    "cityId": 4,
+    "name": "Sample IMAX Wadala",
+    "area": "Wadala",
+    "address": "Wadala, Mumbai",
+    "format": "Multiplex",
+    "facilities": [
+      "Online Food Ordering",
+      "Wheelchair Access",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 10,
+    "cityId": 5,
+    "name": "Sample Cinemas Saket",
+    "area": "Saket",
+    "address": "Saket, Delhi",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 11,
+    "cityId": 5,
+    "name": "Sample Cinemas Rajouri",
+    "area": "Rajouri Garden",
+    "address": "Rajouri Garden, Delhi",
+    "format": "Multiplex",
+    "facilities": [
+      "Online Food Ordering",
+      "Wheelchair Access",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 12,
+    "cityId": 6,
+    "name": "Sample Cinemas Brookefields",
+    "area": "Brookefields",
+    "address": "Brookefields, Coimbatore",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 13,
+    "cityId": 6,
+    "name": "Sample Cinemas Peelamedu",
+    "area": "Peelamedu",
+    "address": "Peelamedu, Coimbatore",
+    "format": "Multiplex",
+    "facilities": [
+      "Online Food Ordering",
+      "Wheelchair Access",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 14,
+    "cityId": 7,
+    "name": "Sample Cinemas Madurai Central",
+    "area": "Goripalayam",
+    "address": "Goripalayam, Madurai",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 15,
+    "cityId": 8,
+    "name": "Sample Cinemas Trichy Main",
+    "area": "Thillai Nagar",
+    "address": "Thillai Nagar, Tiruchirappalli",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  },
+  {
+    "id": 16,
+    "cityId": 9,
+    "name": "Sample Cinemas Vellore Fort",
+    "area": "Katpadi",
+    "address": "Katpadi, Vellore",
+    "format": "Premium Multiplex",
+    "facilities": [
+      "Dolby Atmos",
+      "Recliners",
+      "Food Court",
+      "Parking"
+    ],
+    "demo": true
+  }
+]

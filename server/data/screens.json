@@ -1,0 +1,1926 @@
+[
+  {
+    "id": 1,
+    "theatreId": 1,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 2,
+    "theatreId": 1,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 3,
+    "theatreId": 1,
+    "name": "Screen 3",
+    "format": "IMAX",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      4,
+      10
+    ]
+  },
+  {
+    "id": 4,
+    "theatreId": 2,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 5,
+    "theatreId": 2,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 6,
+    "theatreId": 3,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 7,
+    "theatreId": 3,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 8,
+    "theatreId": 4,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 9,
+    "theatreId": 4,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 10,
+    "theatreId": 4,
+    "name": "Screen 3",
+    "format": "IMAX",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      4,
+      10
+    ]
+  },
+  {
+    "id": 11,
+    "theatreId": 5,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 12,
+    "theatreId": 5,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 13,
+    "theatreId": 6,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 14,
+    "theatreId": 6,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 15,
+    "theatreId": 7,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 16,
+    "theatreId": 7,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 17,
+    "theatreId": 7,
+    "name": "Screen 3",
+    "format": "IMAX",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      4,
+      10
+    ]
+  },
+  {
+    "id": 18,
+    "theatreId": 8,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 19,
+    "theatreId": 8,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 20,
+    "theatreId": 9,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 21,
+    "theatreId": 9,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 22,
+    "theatreId": 10,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 23,
+    "theatreId": 10,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 24,
+    "theatreId": 10,
+    "name": "Screen 3",
+    "format": "IMAX",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      4,
+      10
+    ]
+  },
+  {
+    "id": 25,
+    "theatreId": 11,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 26,
+    "theatreId": 11,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 27,
+    "theatreId": 12,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 28,
+    "theatreId": 12,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 29,
+    "theatreId": 13,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 30,
+    "theatreId": 13,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 31,
+    "theatreId": 13,
+    "name": "Screen 3",
+    "format": "IMAX",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      4,
+      10
+    ]
+  },
+  {
+    "id": 32,
+    "theatreId": 14,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 33,
+    "theatreId": 14,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 34,
+    "theatreId": 15,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 35,
+    "theatreId": 15,
+    "name": "Screen 2",
+    "format": "Dolby Atmos",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 36,
+    "theatreId": 16,
+    "name": "Screen 1",
+    "format": "2D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 12,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 12,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 12,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      6
+    ]
+  },
+  {
+    "id": 37,
+    "theatreId": 16,
+    "name": "Screen 2",
+    "format": "3D",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 10,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "E",
+        "seats": 10,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 10,
+        "category": "recliner"
+      },
+      {
+        "label": "G",
+        "seats": 10,
+        "category": "recliner"
+      }
+    ],
+    "aisleAfter": [
+      5
+    ]
+  },
+  {
+    "id": 38,
+    "theatreId": 16,
+    "name": "Screen 3",
+    "format": "IMAX",
+    "rows": [
+      {
+        "label": "A",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "B",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "C",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "D",
+        "seats": 14,
+        "category": "standard"
+      },
+      {
+        "label": "E",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "F",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "G",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "H",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "I",
+        "seats": 14,
+        "category": "premium"
+      },
+      {
+        "label": "J",
+        "seats": 14,
+        "category": "premium"
+      }
+    ],
+    "aisleAfter": [
+      4,
+      10
+    ]
+  }
+]

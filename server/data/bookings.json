@@ -1,0 +1,166 @@
+[
+  {
+    "id": "STMWYHK3RDO52",
+    "clientId": "c-6dsq8oj8cjemwyhgbsy",
+    "showId": 176,
+    "movieId": 1,
+    "theatreId": 3,
+    "cityId": 1,
+    "screenId": 6,
+    "seats": [
+      "E9"
+    ],
+    "seatDetails": [
+      {
+        "id": "E9",
+        "category": "premium",
+        "price": 280
+      }
+    ],
+    "amount": 280,
+    "fee": 30,
+    "total": 310,
+    "customer": {
+      "name": "Suhaas Sarabu",
+      "email": "suhaas.sarabu@gmail.com"
+    },
+    "payment": {
+      "method": "upi",
+      "simulated": true,
+      "status": "paid (demo)"
+    },
+    "status": "cancelled",
+    "createdAt": "2026-11-27T04:33:06.313Z",
+    "cancelledAt": "2026-11-27T04:33:21.803Z"
+  },
+  {
+    "id": "STMWYI3IQVE6G",
+    "clientId": "c-6dsq8oj8cjemwyhgbsy",
+    "showId": 161,
+    "movieId": 3,
+    "theatreId": 1,
+    "cityId": 1,
+    "screenId": 3,
+    "seats": [
+      "I8"
+    ],
+    "seatDetails": [
+      {
+        "id": "I8",
+        "category": "premium",
+        "price": 420
+      }
+    ],
+    "amount": 420,
+    "fee": 30,
+    "snacks": [
+      {
+        "id": "sn15",
+        "name": "Packaged Water",
+        "qty": 1,
+        "price": 60
+      },
+      {
+        "id": "sn14",
+        "name": "Masala Chai",
+        "qty": 1,
+        "price": 90
+      }
+    ],
+    "snacksTotal": 150,
+    "intervalTime": "11:52",
+    "snackStatus": "ordered",
+    "total": 600,
+    "customer": {
+      "name": "Suhaas Sarabu",
+      "email": "suhaas.sarabu@gmail.com"
+    },
+    "payment": {
+      "method": "card",
+      "simulated": true,
+      "status": "paid (demo)"
+    },
+    "status": "confirmed",
+    "createdAt": "2026-11-27T04:48:12.199Z"
+  },
+  {
+    "id": "STMWYM0KB6GGA",
+    "clientId": "c-6dsq8oj8cjemwyhgbsy",
+    "showId": 206,
+    "movieId": 1,
+    "theatreId": 6,
+    "cityId": 3,
+    "screenId": 14,
+    "seats": [
+      "F4",
+      "F5"
+    ],
+    "seatDetails": [
+      {
+        "id": "F4",
+        "category": "recliner",
+        "price": 540
+      },
+      {
+        "id": "F5",
+        "category": "recliner",
+        "price": 540
+      }
+    ],
+    "amount": 1080,
+    "fee": 60,
+    "snacks": [],
+    "snacksTotal": 0,
+    "intervalTime": "15:23",
+    "snackStatus": "none",
+    "total": 1140,
+    "customer": {
+      "name": "Suhaas Sarabu",
+      "email": "suhaas.sarabu@gmail.com"
+    },
+    "payment": {
+      "method": "card",
+      "simulated": true,
+      "status": "paid (demo)"
+    },
+    "status": "confirmed",
+    "createdAt": "2026-11-27T06:37:52.722Z"
+  },
+  {
+    "id": "STMWYM2XXSTOT",
+    "clientId": "c-6dsq8oj8cjemwyhgbsy",
+    "showId": 203,
+    "movieId": 5,
+    "theatreId": 6,
+    "cityId": 3,
+    "screenId": 13,
+    "seats": [
+      "E10"
+    ],
+    "seatDetails": [
+      {
+        "id": "E10",
+        "category": "premium",
+        "price": 280
+      }
+    ],
+    "amount": 280,
+    "fee": 30,
+    "snacks": [],
+    "snacksTotal": 0,
+    "intervalTime": "20:00",
+    "snackStatus": "none",
+    "total": 310,
+    "customer": {
+      "name": "Suhaas Sarabu",
+      "email": "suhaas.sarabu@gmail.com"
+    },
+    "payment": {
+      "method": "card",
+      "simulated": true,
+      "status": "paid (demo)"
+    },
+    "status": "confirmed",
+    "createdAt": "2026-11-27T06:39:43.696Z"
+  }
+]

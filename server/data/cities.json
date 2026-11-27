@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "popular": true
+  },
+  {
+    "id": 2,
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "popular": true
+  },
+  {
+    "id": 4,
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "popular": true
+  },
+  {
+    "id": 5,
+    "name": "Delhi",
+    "state": "Delhi",
+    "popular": true
+  },
+  {
+    "id": 6,
+    "name": "Coimbatore",
+    "state": "Tamil Nadu",
+    "popular": true
+  },
+  {
+    "id": 7,
+    "name": "Madurai",
+    "state": "Tamil Nadu",
+    "popular": false
+  },
+  {
+    "id": 8,
+    "name": "Tiruchirappalli",
+    "state": "Tamil Nadu",
+    "popular": false
+  },
+  {
+    "id": 9,
+    "name": "Vellore",
+    "state": "Tamil Nadu",
+    "popular": false
+  }
+]

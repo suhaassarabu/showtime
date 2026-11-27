@@ -1,0 +1,13 @@
+{
+  "name": "showtime",
+  "version": "1.0.0",
+  "description": "ShowTime - 3D cinema discovery and ticket booking",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "seed": "node server/utils/seed.js && node server/utils/seedExtras.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

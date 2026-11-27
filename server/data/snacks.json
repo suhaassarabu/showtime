@@ -1,0 +1,122 @@
+[
+  {
+    "id": "sn1",
+    "category": "Combos",
+    "name": "Combo 1",
+    "description": "Large popcorn and 2 soft drinks",
+    "price": 480,
+    "veg": true
+  },
+  {
+    "id": "sn2",
+    "category": "Combos",
+    "name": "Couple Combo",
+    "description": "Large popcorn, 2 drinks and nachos",
+    "price": 650,
+    "veg": true
+  },
+  {
+    "id": "sn3",
+    "category": "Popcorn",
+    "name": "Salted Popcorn (Regular)",
+    "description": "Classic salted",
+    "price": 180,
+    "veg": true
+  },
+  {
+    "id": "sn4",
+    "category": "Popcorn",
+    "name": "Salted Popcorn (Large)",
+    "description": "Classic salted, large tub",
+    "price": 260,
+    "veg": true
+  },
+  {
+    "id": "sn5",
+    "category": "Popcorn",
+    "name": "Caramel Popcorn",
+    "description": "Sweet caramel coating",
+    "price": 220,
+    "veg": true
+  },
+  {
+    "id": "sn6",
+    "category": "Popcorn",
+    "name": "Cheese Popcorn",
+    "description": "Cheddar seasoning",
+    "price": 230,
+    "veg": true
+  },
+  {
+    "id": "sn7",
+    "category": "Snacks",
+    "name": "Nachos with Salsa",
+    "description": "Corn chips with tomato salsa",
+    "price": 220,
+    "veg": true
+  },
+  {
+    "id": "sn8",
+    "category": "Snacks",
+    "name": "French Fries",
+    "description": "Crispy salted fries",
+    "price": 150,
+    "veg": true
+  },
+  {
+    "id": "sn9",
+    "category": "Snacks",
+    "name": "Veg Puff",
+    "description": "Baked puff with spiced filling",
+    "price": 110,
+    "veg": true
+  },
+  {
+    "id": "sn10",
+    "category": "Snacks",
+    "name": "Samosa (2 pcs)",
+    "description": "Served with chutney",
+    "price": 100,
+    "veg": true
+  },
+  {
+    "id": "sn11",
+    "category": "Snacks",
+    "name": "Chicken Popcorn Bites",
+    "description": "Crumb-fried chicken bites",
+    "price": 260,
+    "veg": false
+  },
+  {
+    "id": "sn12",
+    "category": "Beverages",
+    "name": "Soft Drink (Large)",
+    "description": "Chilled cola",
+    "price": 120,
+    "veg": true
+  },
+  {
+    "id": "sn13",
+    "category": "Beverages",
+    "name": "Cold Coffee",
+    "description": "Iced milk coffee",
+    "price": 170,
+    "veg": true
+  },
+  {
+    "id": "sn14",
+    "category": "Beverages",
+    "name": "Masala Chai",
+    "description": "Hot spiced tea",
+    "price": 90,
+    "veg": true
+  },
+  {
+    "id": "sn15",
+    "category": "Beverages",
+    "name": "Packaged Water",
+    "description": "500 ml",
+    "price": 60,
+    "veg": true
+  }
+]
