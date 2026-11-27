@@ -12,6 +12,8 @@ ShowTime is a movie discovery and ticket booking web application with an interac
 
 https://showtime-fias.onrender.com/
 
+---
+
 ## Features
 
 **Discovery**
