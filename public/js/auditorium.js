@@ -139,7 +139,8 @@ export class Auditorium {
   // ---- camera -------------------------------------------------------------
   overview(instant) {
     this.rowFocus = -1; this.current = null; this.refresh();
-    this._fly(new THREE.Vector3(0, 6.5 + this.rowPos.length * 0.25, this.D + 4), new THREE.Vector3(0, 2, this.D * 0.35), 50, 'overview', instant);
+    // Default view: close to the seats, screen centred, so the first thing seen is the auditorium.
+    this._fly(new THREE.Vector3(0, 4.6 + this.rowPos.length * 0.3, this.D * 0.88), new THREE.Vector3(0, 2.2, this.D * 0.3), 56, 'overview', instant);
   }
   focusRow(i) {
     this.rowFocus = i; this.current = null; this.refresh();
@@ -221,6 +222,7 @@ export class Auditorium {
       if (t.t >= 1) { this.tw = null; this._configure(); }
     } else this.controls.update();
     this.renderer.render(this.scene, this.camera);
+    if (this.mesh && !this.ready) { this.ready = true; this.cb.onReady?.(); }
   }
   dispose() {
     cancelAnimationFrame(this.raf); this.ro.disconnect();
